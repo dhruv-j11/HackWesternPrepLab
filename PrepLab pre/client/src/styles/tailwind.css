@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neutral text-primary font-sans;
+  }
+}
+
+@layer utilities {
+  .card-elevation {
+    @apply transition-shadow duration-300 hover:shadow-lg;
+  }
+}
+

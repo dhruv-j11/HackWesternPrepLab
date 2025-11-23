@@ -1,0 +1,23 @@
+// Vision utilities for image processing
+
+export function imageDataToCanvas(imageData, canvas) {
+  const ctx = canvas.getContext('2d')
+  canvas.width = imageData.width
+  canvas.height = imageData.height
+  ctx.putImageData(imageData, 0, 0)
+  return canvas
+}
+
+export function canvasToImageData(canvas) {
+  const ctx = canvas.getContext('2d')
+  return ctx.getImageData(0, 0, canvas.width, canvas.height)
+}
+
+export function videoToImageData(video, canvas) {
+  const ctx = canvas.getContext('2d')
+  canvas.width = video.videoWidth || video.width
+  canvas.height = video.videoHeight || video.height
+  ctx.drawImage(video, 0, 0, canvas.width, canvas.height)
+  return ctx.getImageData(0, 0, canvas.width, canvas.height)
+}
+

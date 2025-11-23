@@ -1,0 +1,45 @@
+/* Component-specific styles */
+.breathing-circle {
+  animation: pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+.progress-bar {
+  transition: width 0.3s ease;
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .card {
+    border: 2px solid currentColor;
+  }
+}
+
+.high-contrast {
+  --tw-text-opacity: 1;
+}
+
+.high-contrast .card {
+  border: 2px solid currentColor;
+}
+
+.high-contrast button {
+  border: 2px solid currentColor;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid #635BFF;
+  outline-offset: 2px;
+}
+
