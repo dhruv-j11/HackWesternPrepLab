@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "PrepLab",
+    "slug": "preplab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.preplab.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PrepLab needs access to your camera to analyze your facial expressions and vital signs during interview practice.",
+        "NSMicrophoneUsageDescription": "PrepLab needs access to your microphone to analyze your speech and provide feedback."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.preplab.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow PrepLab to access your camera for interview practice analysis."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow PrepLab to access your microphone for speech analysis."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
